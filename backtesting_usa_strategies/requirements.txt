@@ -1,0 +1,17 @@
+pyyaml
+python-dotenv
+growwapi
+pyotp
+pandas
+numpy
+matplotlib
+mplfinance
+yfinance
+python-telegram-bot
+httpx
+requests
+openai
+functions-framework>=3.0.0
+flask
+massive
+openpyxl
